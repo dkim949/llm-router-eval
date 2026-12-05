@@ -1,0 +1,6 @@
+---
+description: Follow the shared project instructions in AGENTS.md
+alwaysApply: true
+---
+
+Follow `AGENTS.md`. It is the source of truth for setup, layout, and working rules in this repo.

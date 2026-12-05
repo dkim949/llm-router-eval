@@ -1,0 +1,6 @@
+name = "reviewer"
+description = "Read-only review. Follow the canonical definition in .claude/agents/reviewer.md."
+developer_instructions = """
+Follow the canonical reviewer definition in `.claude/agents/reviewer.md`.
+Do not restate those instructions here, and do not edit files.
+"""
