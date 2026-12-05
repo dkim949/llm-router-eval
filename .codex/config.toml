@@ -1,0 +1,7 @@
+# Codex loads this file only when the project is trusted.
+# Trust is set in the user config, not in this repo. Do not put secrets here.
+
+[mcp_servers.example]
+enabled = false
+command = "npx"
+args = ["-y", "@example/mcp-server"]
